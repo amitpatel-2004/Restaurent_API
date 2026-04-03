@@ -1,0 +1,26 @@
+# --- Python Basics ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Environments ---
+.venv/
+venv/
+env/
+.env
+
+# --- Testing & Coverage ---
+.pytest_cache/
+.coverage
+coverage.xml
+
+# --- IDEs & OS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# --- Database ---
+*.db
+*.sqlite3
+.aerich/
